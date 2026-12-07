@@ -62,5 +62,9 @@ pip install vosk sounddevice requests pyautogui pyttsx3
 📁 Jarvis/
  ├── 📄 ЗАПУСТИТЬ_ДЖАРВИСА.bat   # Скрипт быстрого запуска
  ├── 📄 jarvis_school.py         # Основной код ассистента
- └── 📁 model/                   # Распакованная модель Vosk для распознавания речи
+ ├── 📁 model/                   # Распакованная модель Vosk для распознавания речи
+ ├── 📁 ollama/                  # Портативный движок Ollama
+ ├── 📁 ollama_models/           # Веса нейросети (qwen2.5:1.5b)
+ ├── 📁 python/                  # Портативный Python со всеми библиотеками
+ └── 📁 torch_cache/             # Кэш движка озвучки (синтеза речи)
 ```
